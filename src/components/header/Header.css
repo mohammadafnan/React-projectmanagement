@@ -1,0 +1,121 @@
+.headercss {
+  width: 95vw;
+  height: 70px;
+  background-color: #0f1214d6;
+  z-index: 9999;
+  position: fixed;
+  color: white;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid #565dec6e;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+     padding: 0 42px;
+  gap: 16px;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.header-menu-icon {
+  cursor: pointer;
+  font-size: 30px;
+  color: #caccff;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand-eyebrow {
+  margin: 0;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.brand-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 650;
+}
+
+.header-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-user__meta {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+}
+
+.header-user__role {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.header-user__name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.header-avatar {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid rgba(86, 94, 236, 0.7);
+}
+
+.header-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.header-avatar__status {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: #4caf50;
+  border-radius: 50%;
+  border: 2px solid #0f1214;
+  bottom: 4px;
+  right: 4px;
+}
+
+h3{
+  padding-left: 80px;
+  /* font-weight: 100; */
+
+}
+
+@media (max-width: 600px) {
+  .headercss {
+    padding: 0 12px;
+  }
+
+  .brand-title {
+    font-size: 18px;
+  }
+
+  .header-user__meta {
+    display: none;
+  }
+
+  .header-avatar {
+    width: 38px;
+    height: 38px;
+  }
+}

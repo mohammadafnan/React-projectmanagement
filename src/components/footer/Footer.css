@@ -1,0 +1,16 @@
+    .footercss{
+        width: 100%;
+        height: 70px;
+        /* background-color:#0f1214 ; */
+        background-color: #080a0d;
+        color: white;
+        /* margin-top: auto; */
+        text-align: end;
+
+    }
+
+    h5{
+        padding-right: 20px;
+        font-weight: 100;
+
+    }
